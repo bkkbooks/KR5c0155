@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0155/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0155/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上老君說常清靜經註(五)
+  date: '2015-08-29 00:48:42.099607'
+  source:
+    repository: kanripo
+    path: KR5c0155
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0155_000-ZTDZ.yaml, hash: 'sha256:4b4f04ed8d1312b14086c61eaa8f6a2bc54cd49dd6efcba38f7ffa8ab1eae885'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0155_000-ZTDZ.markers.yaml, hash: 'sha256:95f6d29ad9ebd7aaa6071a48c97f6df1de899f5e9af45442ea5d95aea3dc8f63'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0155_SJB_000-170182c
+    span:
+    - body
+    - 0
+    - 10504
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:99828625f55cc4ac79532f6e9531a05344978c6a6b78357de639ccb19c891b3c

@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5c0155/v1
+canonical_location: https://kanripo.org/bkk/KR5c0155/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上老君說常清靜經註(五)
+  identifiers:
+    alt_id:
+    - DZ0759
+  date: '2015-08-29 00:48:42.099607'
+  source:
+    repository: kanripo
+    path: KR5c0155
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0155_000.yaml, hash: 'sha256:0cb378c2350eb87a12d524fbd3b6589ea05dfa197c7d8a35ae40eb29f0bb7746'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0155_000.markers.yaml, hash: 'sha256:602ad322cb49e7aeb50b0cf8e511be56ddbe8832e6ed05c38bcbf8687e78de71'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0155_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 10504
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8fb5f774d581a0227ef6472c631faf2f6a2fd05ecf89fb92e55fed92d3107e62
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
